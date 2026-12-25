@@ -1,0 +1,9 @@
+# everything that is generated goes to build/; paths.txt holds the paths of one computer
+build/
+paths.txt
+__pycache__/
+*.pyc
+*.bit
+*.log
+*.jou
+.Xil/

@@ -1,0 +1,2 @@
+# usage: tb/pc.sh      seconds. Compares the fast version with the plain one on this computer, and builds the tournament program (needs gcc)
+. "$(dirname "$0")/../env.sh"; cd "$ROOT"; S="sw/rules2.c sw/think2.c sw/think2_vec.c"; gcc -O3 -mavx2 -Wall -Isw -o build/check2.exe tb/check2.c $S && gcc -O3 -mavx2 -w -Isw -o build/arena2.exe tb/arena2.c $S sw/solve2.c && build/check2.exe ${1:-80} ${2:-51}

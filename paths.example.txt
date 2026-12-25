@@ -1,0 +1,6 @@
+# 第一次用：复制成 paths.txt，改成自己电脑上的路径（paths.txt 不进 Git） #
+# 用正斜杠，等号两边不留空格 #
+VIVADO=C:/Xilinx/Vivado/2018.3
+SDK=C:/Xilinx/SDK/2018.3
+PYTHON=python
+PORT=COM3
